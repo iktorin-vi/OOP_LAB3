@@ -1,0 +1,27 @@
+[
+    {
+        "line_color": "Червоний",
+        "length": 10,
+        "angle": 45
+    },
+    {
+        "line_color": "Синій",
+        "length": 5,
+        "angle": 90
+    },
+    {
+        "line_color": "Зелений",
+        "length": 15,
+        "angle": 0
+    },
+    {
+        "line_color": "Чорний",
+        "length": 7.5,
+        "angle": 120
+    },
+    {
+        "line_color": "Жовтий",
+        "length": 20,
+        "angle": 30
+    }
+]

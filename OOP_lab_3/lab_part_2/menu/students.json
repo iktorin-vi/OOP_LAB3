@@ -1,0 +1,30 @@
+[
+    {
+        "last_name": "Петренко",
+        "first_name": "Іван",
+        "course": 2,
+        "student_id": "KB123",
+        "birth_date": "2004 01 15"
+    },
+    {
+        "last_name": "Іванова",
+        "first_name": "Марія",
+        "course": 2,
+        "student_id": "KB124",
+        "birth_date": "2004 07 20"
+    },
+    {
+        "last_name": "Сидоренко",
+        "first_name": "Олег",
+        "course": 3,
+        "student_id": "KB125",
+        "birth_date": "2003 12 05"
+    },
+    {
+        "last_name": "Коваленко",
+        "first_name": "Анна",
+        "course": 2,
+        "student_id": "KB126",
+        "birth_date": "2004 02 25"
+    }
+]
